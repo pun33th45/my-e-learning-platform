@@ -1,43 +1,41 @@
-My E-Learning Platform
+﻿# Secret Coder
 
-A responsive web template for online courses, built with HTML, CSS (Bootstrap), and JavaScript.
+Secret Coder is a responsive education/course website template for showcasing online classes, instructors, course categories, testimonials, and signup flows.
 
 ## Features
 
-- Modern course showcase
-- Category navigation
-- Fully responsive
+- Multi-page course website template
+- Homepage, courses, team, testimonials, login, signup, and contact pages
+- Bootstrap-based responsive layout
+- SCSS source files and compiled CSS
+- Carousel, animation, and UI library assets
 
-## Getting Started
-
-### Prerequisites
-
-Before you begin, ensure you have the following prerequisites:
-
-- Web browser (e.g., Chrome, Firefox, Safari)
-- Text editor (e.g., Visual Studio Code, Sublime Text)
-
-### Installation
-
-1. Clone the repository or directly download the zip file 
-2. Open the project in your preferred text editor.
-3. Launch the `index.html` file in a web browser.
-
-## Technologies Used
+## Tech Stack
 
 - HTML
-- CSS
-- Bootstrap 5
+- SCSS / CSS
+- Bootstrap
 - JavaScript
+- jQuery plugins and UI libraries
 
-📱 Moreover, I've ensured that the website is fully responsive on all screens, making it accessible and user-friendly across various devices. 📱💡
+## Installation
 
-## Contributing 
+No build step is required for the compiled template. Open `index.html` in a browser.
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](/issues).
+For SCSS customization, edit files under `scss/` and compile them into `css/style.css` with your preferred Sass workflow.
 
-Project by Puneeth raj yadav
+## Usage
+
+Use this as a foundation for an online course, coaching, or education landing website. Replace images, course content, instructor profiles, and links with production content.
+
+## Screenshots
+
+Add preview screenshots under a future `screenshots/` folder.
+
+## Contributing
+
+Contributions are welcome. Keep vendor assets organized and avoid committing temporary design exports.
 
 ## License
 
-This project is **free to use** and does not contains any license.
+MIT
